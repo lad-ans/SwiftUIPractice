@@ -32,8 +32,8 @@
 		7AA505162E16FA80009EC22A = {
 			isa = PBXGroup;
 			children = (
-				7AA505212E16FA80009EC22A /* SwiftUIPractice */,
 				7AA505202E16FA80009EC22A /* Products */,
+				7AA505212E16FA80009EC22A /* SwiftUIPractice */,
 			);
 			sourceTree = "<group>";
 		};
@@ -86,11 +86,13 @@
 				};
 			};
 			buildConfigurationList = 7AA5051A2E16FA80009EC22A /* Build configuration list for PBXProject "SwiftUIPractice" */;
-			developmentRegion = en;
+			developmentRegion = "pt-MZ";
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
+				"pt-PT",
+				"pt-MZ",
 			);
 			mainGroup = 7AA505162E16FA80009EC22A;
 			minimizedProjectReferenceProxies = 1;
